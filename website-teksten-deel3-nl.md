@@ -52,9 +52,9 @@ Een **verdiepende ademcoaching** (ongeveer tweeënhalf uur) geeft meer tijd voor
 
 Welke vorm bij je past, bepalen we samen.
 
-**Mijn eigen ervaring**
+**Mijn manier van begeleiden**
 
-Ik begon zelf als scepticus. Tijdens mijn eerste ademreis zag ik anderen huilen en lachen, en ik dacht: dit is toneel. Tot ik zelf ging ademen. Er kwam van alles naar boven, en ik stuitte op een blokkade in mijn rug. Hoe harder ik duwde, hoe vaster het zat. Pas toen ik losliet en rustig bleef ademen, kwam er beweging, en daarna een diepe rust die ik nooit eerder had gevoeld. Die ervaring wil ik delen.
+Ik geef alleen door wat ik zelf beoefen. Ik weet uit eigen ervaring hoe het is om sceptisch te beginnen, alles onder controle te willen houden en te merken dat er pas iets in beweging komt als je loslaat. Daarom dwing ik niets af. Jij bepaalt het tempo, en ik zorg voor de ruimte waarin alles er mag zijn.
 
 **Voor wie?**
 
@@ -64,7 +64,7 @@ Voor iedereen die veel in het hoofd zit, vastloopt in controleren, afwegen of ve
 
 Ademwerk kan sterke lichamelijke en emotionele reacties oproepen. Ik begeleid dat proces zorgvuldig, maar ik ben geen therapeut en bied geen traumabehandeling. Intensief ademwerk is niet geschikt tijdens de zwangerschap en bij onder meer epilepsie of hart- en vaatziekten. Dit bespreken we altijd vooraf bij de intake.
 
-OFFEN: Rücken oben oder unten; Abschnitt "Mijn eigen ervaring" ok?
+OFFEN: Abschnitt "Mijn manier van begeleiden" ok oder weglassen?
 
 ## Reiki
 

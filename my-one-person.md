@@ -20,7 +20,7 @@ Sie beginnt skeptisch und genervt: andere in der Gruppe schreien, lachen, überg
 
 Während sie weiteratmet, wird sie durch Trommeln und Geräusche überreizt. Die Geräusche versetzen sie in eine reale Erinnerung: eine frühere Bedrohungssituation aus ihrer Kindheit/Jugend (ein Überfall durch Skinheads auf einem Zeltplatz zu DDR-Zeiten). Echte Todesangst kommt hoch. Sie geht in die fötale Haltung, um sich abzuschotten und zu schützen.
 
-Ein Begleiter kommt zu ihr, redet ihr gut zu, sagt ihr, dass sie alles richtig macht und ihren Space hält, ermutigt sie, sanfter weiterzuatmen. Sie beginnt erneut, sanfter. Sie stößt auf eine Blockade im unteren Rücken. Sie versucht, mit Druck und Willenskraft hindurchzubrechen — das gelingt nicht (sie versteht später: so funktioniert es nicht). Sie gibt den Kontrollversuch auf und atmet einfach ruhig weiter. Emotionen kommen hoch, sie weint. Danach: kein Kopf mehr, nur noch der Körper, Stille, Frieden.
+Ein Begleiter kommt zu ihr, redet ihr gut zu, sagt ihr, dass sie alles richtig macht und ihren Space hält, ermutigt sie, sanfter weiterzuatmen. Sie beginnt erneut, sanfter. Sie stößt auf eine Blockade im oberen Rücken. Sie versucht, mit Druck und Willenskraft hindurchzubrechen — das gelingt nicht (sie versteht später: so funktioniert es nicht). Sie gibt den Kontrollversuch auf und atmet einfach ruhig weiter. Emotionen kommen hoch, sie weint. Danach: kein Kopf mehr, nur noch der Körper, Stille, Frieden.
 
 ## Was sie fühlt
 
