@@ -39,7 +39,7 @@ Er bestaan veel ademtechnieken, elk met een eigen werking. In mijn sessies en le
 Elke sessie bestaat uit drie delen:
 
 - **Intake.** We beginnen met een gesprek. Wat breng je mee, wat speelt er, wat wil je onderzoeken? Ik vraag ook naar je gezondheid, zodat ik weet welke vorm van ademwerk goed voor je is.
-- **Ademsessie.** Afhankelijk van de oefening lig je op een mat, zit je of sta je. Ik leid je de adem in en begeleid je de hele tijd. Soms ondersteun ik je met aanraking, bijvoorbeeld door rustig bepaalde drukpunten aan te tikken. Dat doe ik altijd alleen met jouw toestemming. Bij de verdiepende ademreis adem je op muziek, die je meeneemt door de verschillende fasen van de reis. Je hoeft niets te bereiken. Wat er komt, mag er zijn: ontspanning, tintelingen, warmte, emoties, herinneringen of juist stilte.
+- **Ademsessie.** Afhankelijk van de oefening lig je op een mat, zit je of sta je. Ik leid je de adem in en begeleid je de hele tijd. Soms ondersteun ik je met aanraking, met dearmouring: door rustig bepaalde drukpunten aan te raken of aan te tikken, help ik je lichaam om vastgehouden spanning los te laten. Dat doe ik altijd alleen met jouw toestemming. Bij de verdiepende ademreis adem je op muziek, die je meeneemt door de verschillende fasen van de reis. Je hoeft niets te bereiken. Wat er komt, mag er zijn: ontspanning, tintelingen, warmte, emoties, herinneringen of juist stilte.
 - **Integratie en nabespreking.** Na de ademsessie neem je de tijd om te landen, vaak met een korte meditatie. Daarna bespreken we wat je hebt ervaren en wat je mee naar huis neemt.
 
 Je krijgt vooraf praktische informatie, en na de sessie kun je me altijd bellen als er nog iets nawerkt.
@@ -64,7 +64,7 @@ Voor iedereen die veel in het hoofd zit, vastloopt in controleren, afwegen of ve
 
 Ademwerk kan sterke lichamelijke en emotionele reacties oproepen. Ik begeleid dat proces zorgvuldig, maar ik ben geen therapeut en bied geen traumabehandeling. Intensief ademwerk is niet geschikt tijdens de zwangerschap en bij onder meer epilepsie of hart- en vaatziekten. Dit bespreken we altijd vooraf bij de intake.
 
-OFFEN: Name "Diarmo-Ring" weggelassen (nur Beschreibung); Rücken oben oder unten; Abschnitt "Mijn eigen ervaring" ok?
+OFFEN: Rücken oben oder unten; Abschnitt "Mijn eigen ervaring" ok?
 
 ## Reiki
 
