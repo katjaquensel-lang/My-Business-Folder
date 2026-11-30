@@ -29,7 +29,7 @@ Veel mensen ademen hoog in de borst, snel en door de mond, zeker als ze veel in 
 Er bestaan veel ademtechnieken, elk met een eigen werking. In mijn sessies en lessen gebruik ik onder andere:
 
 - **Kalmerende ademhaling**, zoals de vierkantsademhaling (box breathing) of een verlengde uitademing, om tot rust te komen en spanning los te laten.
-- **Coherente ademhaling**, een rustig, gelijkmatig ritme dat je hart en zenuwstelsel in balans brengt. [OFFEN: oder Buteyko?]
+- **Regulerende ademhaling**, zoals coherente ademhaling en de Buteyko-methode: een rustig, zacht en gelijkmatig ritme dat je hart en zenuwstelsel in balans brengt.
 - **Nadi Shodhana (wisselende neusgatademhaling)**, waarbij je afwisselend door je linker- en rechterneusgat ademt. Brengt rust, balans en focus.
 - **Activerende ademhaling**, zoals Kapalabhati en Bhastrika, krachtig en ritmisch, om je energie te verhogen en je helder en gefocust te voelen.
 - **Verbonden ademhaling**, waarbij in- en uitademing zonder pauze in elkaar overlopen. Deze ademhaling brengt je dieper, voorbij je denken, en vormt de basis van de verdiepende ademreis.
@@ -64,7 +64,7 @@ Voor iedereen die veel in het hoofd zit, vastloopt in controleren, afwegen of ve
 
 Ademwerk kan sterke lichamelijke en emotionele reacties oproepen. Ik begeleid dat proces zorgvuldig, maar ik ben geen therapeut en bied geen traumabehandeling. Intensief ademwerk is niet geschikt tijdens de zwangerschap en bij onder meer epilepsie of hart- en vaatziekten. Dit bespreken we altijd vooraf bij de intake.
 
-OFFEN: "Diamo-Ring" (Klopfen von Druckpunkten) klären; Rücken oben oder unten; Abschnitt "Mijn eigen ervaring" ok?
+OFFEN: Name "Diarmo-Ring" weggelassen (nur Beschreibung); Rücken oben oder unten; Abschnitt "Mijn eigen ervaring" ok?
 
 ## Reiki
 
