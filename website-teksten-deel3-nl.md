@@ -1,12 +1,12 @@
-# Website-teksten deel 3 (in opbouw)
+# Website-teksten deel 3
 
-Status: ENTWURF. Ademwerk wird noch ausführlich überarbeitet (Katja will mehr erzählen: was Atem ist, wie man ihn ausführt und steuert, was er mit uns macht, verschiedene Atemtechniken, wie eine Session bei ihr abläuft). Bewertungen (Testimonials) kommen noch.
+Status: fertig am 01.12.2026. Testimonials schickt Katja separat.
 
 ## Bodywork
 
 Bodywork is de verzamelnaam voor alles waarbij je lichaam het vertrekpunt is: massage, yoga, yogatherapie en Reiki. De weg naar ontspanning, herstel en meer verbinding met jezelf loopt via je lichaam. Daar begin ik.
 
-## Ademwerk (ENTWURF v2, 30.11.)
+## Ademwerk
 
 **Wat is je adem?**
 
@@ -91,7 +91,6 @@ Reiki is een Japanse methode waarbij ik via mijn handen energie doorgeef. Je lig
 
 Reiki kan als losse behandeling en laat zich goed combineren met massage of ademwerk.
 
-*(Reiki op afstand: niet op de website, wel op aanvraag mogelijk.)*
 
 ## Voor bedrijven
 

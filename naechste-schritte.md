@@ -29,7 +29,7 @@
    - Praxis/Druck: mit Telefonnummer.
    - Neu: Buikmassage, Yogapreise.
    - Offen: Yogatherapie auf der Liste lassen? Preis?
-3. IN ARBEIT: Entwürfe in `website-teksten-deel3-nl.md` (Bodywork-Einleitung, Reiki, Bedrijven fertig; Ademwerk wird ausführlich neu geschrieben, Katja erzählt dazu noch viel mehr; Testimonials kommen noch). **Website-Anleitung Teil 3:** Ademwerk (Ademcoaching, Verdiepende ademcoaching), Bodywork, Reiki, Aanbod voor bedrijven (stoelyoga, stoelmassage, ademworkshops).
+3. ERLEDIGT am 01.12.: Teil 3 als `Website-instructies deel 3 By Katja.docx/.pdf` (Bodywork, Ademwerk ausführlich, Reiki, Bedrijven). Testimonials schickt Katja separat an die Website-Bauerin (3 da, Rest folgt). Vorher: Entwürfe in `website-teksten-deel3-nl.md` (Bodywork-Einleitung, Reiki, Bedrijven fertig; Ademwerk wird ausführlich neu geschrieben, Katja erzählt dazu noch viel mehr; Testimonials kommen noch). **Website-Anleitung Teil 3:** Ademwerk (Ademcoaching, Verdiepende ademcoaching), Bodywork, Reiki, Aanbod voor bedrijven (stoelyoga, stoelmassage, ademworkshops).
 
 ## Wo was liegt
 
