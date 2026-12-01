@@ -54,17 +54,36 @@ Welke vorm bij je past, bepalen we samen.
 
 **Mijn manier van begeleiden**
 
-Ik geef alleen door wat ik zelf beoefen. Ik weet uit eigen ervaring hoe het is om sceptisch te beginnen, alles onder controle te willen houden en te merken dat er pas iets in beweging komt als je loslaat. Daarom dwing ik niets af. Jij bepaalt het tempo, en ik zorg voor de ruimte waarin alles er mag zijn.
+Ik geef alleen door wat ik zelf beoefen. Ik weet uit eigen ervaring hoe het is om sceptisch te beginnen, alles onder controle te willen houden en te merken dat er pas iets in beweging komt als je loslaat.
+
+Ik heel niemand. Dat doe je zelf. Je lichaam weet heel goed wat het nodig heeft om spanning los te laten en weer in balans te komen, en je adem helpt je daarbij. Mijn rol is begeleiden: ik houd de ruimte voor je vast, zodat jij je kunt overgeven aan wat er gebeurt.
+
+In die ruimte mag alles er zijn: tranen, boosheid, lachen, trillen of juist stilte. Niets is te veel en niets is fout. Je hoeft niets te presteren en niets uit te leggen. Ik ben er, ik let op je en ik vertrouw op jouw proces.
+
+Ik werk altijd op het niveau dat bij jou past. Niet elke sessie hoeft diep te gaan. Soms is rustig leren ademen precies wat je nodig hebt. Soms is er ruimte om dieper te gaan en emoties en ervaringen los te laten die je al lang in je lichaam meedraagt. Ook daarvoor ben ik opgeleid, en ook daarin begeleid ik je zorgvuldig. Jij bepaalt het tempo.
 
 **Voor wie?**
 
-Voor iedereen die veel in het hoofd zit, vastloopt in controleren, afwegen of verantwoorden, stress of onrust ervaart, of merkt dat er iets vastzit zonder precies te weten wat. En voor iedereen die nieuwsgierig is naar wat de adem kan doen.
+Je adem kan je op veel manieren ondersteunen. Ademwerk is bijvoorbeeld voor jou als je:
+
+- veel in je hoofd zit, piekert of alles onder controle wilt houden
+- stress, onrust of spanning ervaart
+- snel angstig of gejaagd bent en wilt leren hoe je jezelf met je adem kunt kalmeren
+- weinig energie hebt, moe of uitgeput bent, of herstelt van een burn-out of overspanning
+- slecht slaapt
+- verdriet, boosheid of andere emoties meedraagt die nog geen plek hebben gekregen
+- het gevoel hebt dat er iets vastzit, zonder precies te weten wat
+- in een overgangsfase van je leven zit en meer bij jezelf wilt komen
+- meer focus, helderheid of levenslust zoekt
+- gewoon nieuwsgierig bent naar wat je adem voor je kan doen
+
+*Ademwerk kan een mooie aanvulling zijn op begeleiding door je huisarts, psycholoog of andere zorgverlener, maar vervangt die niet.*
 
 **Goed om te weten**
 
-Ademwerk kan sterke lichamelijke en emotionele reacties oproepen. Ik begeleid dat proces zorgvuldig, maar ik ben geen therapeut en bied geen traumabehandeling. Intensief ademwerk is niet geschikt tijdens de zwangerschap en bij onder meer epilepsie of hart- en vaatziekten. Dit bespreken we altijd vooraf bij de intake.
+Ademwerk kan sterke lichamelijke en emotionele reacties oproepen. Ik begeleid dat proces zorgvuldig, maar ik ben geen therapeut en bied geen therapie. Heb je een zware psychische hulpvraag, dan verwijs ik je graag door. Intensief ademwerk is niet geschikt tijdens de zwangerschap en bij onder meer epilepsie of hart- en vaatziekten. Dit bespreken we altijd vooraf bij de intake.
 
-OFFEN: Abschnitt "Mijn manier van begeleiden" ok oder weglassen?
+
 
 ## Reiki
 
