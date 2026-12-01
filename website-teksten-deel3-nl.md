@@ -96,7 +96,7 @@ Reiki kan als losse behandeling en laat zich goed combineren met massage of adem
 
 Gezonde, ontspannen medewerkers zijn de basis van een gezond bedrijf. Daarom kom ik ook naar jouw organisatie, met:
 
-- **Stoelmassage:** een korte, gerichte massage op een speciale massagestoel, gekleed en zonder olie. Ideaal tussen het werk door.
+- **Stoelmassage:** een korte, gerichte massage van nek, schouders en rug op een speciale massagestoel. Ideaal tussen het werk door.
 - **Stoelyoga:** eenvoudige yoga-oefeningen op en naast de bureaustoel, tegen stijve schouders, nek en rug.
 - **Ademworkshops:** leren hoe je met je adem stress verlaagt, je focus vergroot en weer helder kunt denken.
 
