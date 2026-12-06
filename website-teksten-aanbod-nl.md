@@ -115,6 +115,8 @@ Je voelt je ontspannen en tegelijk meer in balans. Lichter, rustiger en meer bij
 
 In mijn praktijk geef ik yoga in kleine groepen van maximaal acht vrouwen. Zo is er ruimte voor persoonlijke aandacht: ik zie je, pas houdingen aan waar nodig en help je om te voelen wat goed is voor jouw lichaam. Elke les duurt 75 minuten. Je bent welkom, wat je niveau of ervaring ook is.
 
+Een les met alleen vrouwen heeft een eigen sfeer. Er ontstaat vaak snel vertrouwen en verbondenheid. Je hoeft je niet te bewijzen of te vergelijken, en er is ruimte om zacht te zijn, je lichaam te laten zijn zoals het is en ruimte in te nemen. Die gedeelde vrouwelijke energie draagt de les en maakt het makkelijker om echt bij jezelf te komen.
+
 ### Vinyasa Yoga
 
 Vinyasa is een dynamische vorm van yoga, waarbij je houdingen vloeiend in elkaar overlopen op het ritme van je adem. Je bouwt kracht en soepelheid op, je lichaam wordt warm en je hoofd komt tot rust doordat je aandacht bij je adem en beweging blijft. Een les vol beweging, met aan het eind tijd voor ontspanning.

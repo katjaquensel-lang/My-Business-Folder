@@ -36,13 +36,14 @@ Er bestaan veel ademtechnieken, elk met een eigen werking. In mijn sessies en le
 
 **Hoe ziet een ademsessie bij mij eruit?**
 
-Elke sessie bestaat uit drie delen:
+Elke sessie bestaat uit deze onderdelen:
 
 - **Intake.** We beginnen met een gesprek. Wat breng je mee, wat speelt er, wat wil je onderzoeken? Ik vraag ook naar je gezondheid, zodat ik weet welke vorm van ademwerk goed voor je is.
 - **Ademsessie.** Afhankelijk van de oefening lig je op een mat, zit je of sta je. Ik leid je de adem in en begeleid je de hele tijd. Soms ondersteun ik je met aanraking. Met dearmouring raak ik rustig bepaalde drukpunten aan of tik ik ze aan, zodat je lichaam vastgehouden spanning kan loslaten. In de rustfase aan het eind ondersteun ik je vaak met Reiki. Aanraking gebeurt altijd alleen met jouw toestemming. Bij de verdiepende ademreis adem je op muziek, die je meeneemt door de verschillende fasen van de reis. Je hoeft niets te bereiken. Wat er komt, mag er zijn: ontspanning, tintelingen, warmte, emoties, herinneringen of juist stilte.
 - **Integratie en nabespreking.** Na de ademsessie neem je de tijd om te landen, vaak met een korte meditatie. Daarna bespreken we wat je hebt ervaren en wat je mee naar huis neemt.
+- **Telefonische nabespreking.** Een paar dagen na de sessie bel ik je voor een korte nabespreking. Hoe gaat het met je, wat werkt er nog na, en is er iets waar je vragen over hebt?
 
-Je krijgt vooraf praktische informatie, en na de sessie kun je me altijd bellen als er nog iets nawerkt.
+Je krijgt vooraf praktische informatie, en ook buiten de nabespreking kun je me altijd bellen als er nog iets nawerkt.
 
 **Ademcoaching of verdiepende ademcoaching?**
 
