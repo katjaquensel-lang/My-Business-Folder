@@ -87,7 +87,7 @@ Veel mensen ervaren verlichting bij spijsverteringsklachten, zoals een opgeblaze
 
 **Goed om te weten**
 
-Een behandeling duurt 90 minuten: een kwartier intake, 60 minuten massage en een kwartier integratie. Buikmassage is niet geschikt tijdens de zwangerschap, kort na een operatie aan de buik of bij acute ontstekingen. Twijfel je? Overleg dan eerst met je huisarts.
+Een behandeling duurt 90 minuten: een kwartier intake, 60 minuten massage en een kwartier integratie. Je kunt een losse behandeling boeken. Toch raad ik aan om te starten met minimaal drie opeenvolgende behandelingen. Je lichaam heeft tijd nodig om te reageren, en meestal merk je pas na een paar sessies echt verschil. Hoeveel behandelingen jij nodig hebt, is voor iedereen anders. Dat bespreken we samen. Buikmassage is niet geschikt tijdens de zwangerschap, kort na een operatie aan de buik of bij acute ontstekingen. Twijfel je? Overleg dan eerst met je huisarts.
 
 ---
 
